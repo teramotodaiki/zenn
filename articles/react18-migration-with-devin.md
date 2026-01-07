@@ -355,7 +355,7 @@ AI エージェントとは直接関係ないが、今回最も苦しめられ�
 
 pnpm を使っておけばパッケージごとの node_modules にインストールされるため、phantom dependencies が起きない(らしい)。ライブラリのバージョンアップがずっと容易になるはずだ。もちろん Bun でも yarn v2 でもいい。
 
-npm ci する際にダウンロードが走らないのも AI エージェント向きである。git workspace と相性が良い。
+npm ci する際にダウンロードが走らないのも AI エージェント向きである。git worktree と相性が良い。
 
 ### 1 issue / N-PRs
 
